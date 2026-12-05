@@ -8,6 +8,9 @@ A Next.js app with an automated test suite built on **Jest** and **React Testing
 - Jest 29 with `jest-environment-jsdom`
 - React Testing Library, `@testing-library/user-event` and `@testing-library/jest-dom`
 
+## Live Link
+https://testing-two-lac-70.vercel.app/
+
 ## Project structure
 
 ```
